@@ -30,6 +30,8 @@ Get-FileHash .\AmmoniteReplayVault-Setup-0.1.0.exe -Algorithm SHA256
 
 It must match the hash published in the release.
 
+You can also check the installer's analysis on **[VirusTotal](https://www.virustotal.com/gui/file/48f7ff6068192970f6b66b053cd6a62e8f607bfcf2160fa3ddd380db443ab6a3)**. Since it isn't signed with a paid certificate, a heuristic/ML engine may raise an isolated false positive; the mainstream antivirus engines (Microsoft Defender, Kaspersky, BitDefender, ESET…) report it clean.
+
 ---
 
 ## Updates
