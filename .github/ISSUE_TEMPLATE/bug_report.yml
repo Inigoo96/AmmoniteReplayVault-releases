@@ -1,0 +1,78 @@
+name: "🐛 Reportar un fallo"
+description: "Algo no funciona como debería."
+title: "[Fallo]: "
+labels: ["fallo"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por ayudar a mejorar Ammonite Replay Vault 🦖
+        Rellena lo que puedas. Cuanto más detalle, más fácil es arreglarlo.
+
+        ⚠️ **No pegues el contenido de tus grabaciones** ni rutas con datos personales. El diagnóstico que exporta la app (desde Ajustes) ya es seguro de adjuntar.
+  - type: input
+    id: version-app
+    attributes:
+      label: "Versión de la app"
+      description: "Aparece en Ajustes o en el nombre del instalador (p. ej. 0.1.0)."
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: version-windows
+    attributes:
+      label: "Versión de Windows"
+      description: "Windows + Ejecutar → escribe winver, y copia la versión/compilación."
+      placeholder: "Windows 11 23H2 (22631.xxxx)"
+    validations:
+      required: true
+  - type: textarea
+    id: que-pasa
+    attributes:
+      label: "¿Qué ha pasado?"
+      description: "Describe el fallo con tus palabras."
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: "¿Cómo lo reproduzco?"
+      description: "Paso a paso, si lo sabes."
+      placeholder: |
+        1. Abrí la app...
+        2. Pulsé...
+        3. Y entonces...
+    validations:
+      required: false
+  - type: textarea
+    id: esperado
+    attributes:
+      label: "¿Qué esperabas que pasara?"
+    validations:
+      required: false
+  - type: dropdown
+    id: perdida
+    attributes:
+      label: "¿Se perdió alguna grabación?"
+      options:
+        - "No"
+        - "Sí, se perdió una grabación que esperaba tener"
+        - "No lo sé"
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostico
+    attributes:
+      label: "Diagnóstico (opcional)"
+      description: "Puedes adjuntar el diagnóstico que exporta la app desde Ajustes. Arrástralo aquí o pega lo relevante."
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmaciones
+    attributes:
+      label: "Antes de enviar"
+      options:
+        - label: "Descargué la app desde la página oficial de Releases de este repositorio."
+          required: true
+        - label: "He buscado y no hay ya otra incidencia abierta sobre esto."
+          required: true
