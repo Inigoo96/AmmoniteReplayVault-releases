@@ -1,0 +1,19 @@
+name: "💡 Suggest an idea"
+description: "Propose an improvement or a new feature."
+title: "[Idea]: "
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: "What would you like?"
+      description: "Tell us the idea and, if you can, what it would help you with."
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "How do you do it today?"
+      description: "If there's a way to work around it right now, tell us. (Optional)"
+    validations:
+      required: false

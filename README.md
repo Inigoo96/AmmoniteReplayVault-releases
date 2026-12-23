@@ -1,3 +1,5 @@
+**🇪🇸 Español** | [🇬🇧 English](README.en.md)
+
 # Ammonite Replay Vault
 
 **Guarda automáticamente tus grabaciones F2 de The Isle: Evrima antes de que el juego las borre o las sobrescriba.** Funciona en segundo plano, en tu propio equipo, sin cuenta ni conexión obligatoria. Después te ayuda a organizarlas, protegerlas y recuperarlas.

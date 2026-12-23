@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: "❓ Dudas de uso"
+  - name: "❓ Dudas de uso (ES)"
     url: https://github.com/Inigoo96/AmmoniteReplayVault-releases#readme
     about: "Antes de abrir una incidencia, échale un vistazo al README (instalación, aviso de Windows, actualizaciones)."
+  - name: "❓ How to use it (EN)"
+    url: https://github.com/Inigoo96/AmmoniteReplayVault-releases/blob/main/README.en.md
+    about: "Before opening an issue, check the README (install, Windows warning, updates)."

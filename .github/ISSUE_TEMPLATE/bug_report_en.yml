@@ -1,0 +1,78 @@
+name: "🐛 Report a bug"
+description: "Something isn't working as it should."
+title: "[Bug]: "
+labels: ["fallo"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Ammonite Replay Vault 🦖
+        Fill in what you can. The more detail, the easier it is to fix.
+
+        ⚠️ **Don't paste the contents of your recordings** or paths with personal data. The diagnostic the app can export (from Settings) is already safe to attach.
+  - type: input
+    id: app-version
+    attributes:
+      label: "App version"
+      description: "Shown in Settings or in the installer file name (e.g. 0.1.0)."
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: windows-version
+    attributes:
+      label: "Windows version"
+      description: "Press Windows + R, type winver, and copy the version/build."
+      placeholder: "Windows 11 23H2 (22631.xxxx)"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: "What happened?"
+      description: "Describe the bug in your own words."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "How do I reproduce it?"
+      description: "Step by step, if you know."
+      placeholder: |
+        1. I opened the app...
+        2. I clicked...
+        3. And then...
+    validations:
+      required: false
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What did you expect to happen?"
+    validations:
+      required: false
+  - type: dropdown
+    id: lost
+    attributes:
+      label: "Did you lose any recording?"
+      options:
+        - "No"
+        - "Yes, a recording I expected to have was lost"
+        - "I don't know"
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: "Diagnostics (optional)"
+      description: "You can attach the diagnostic the app exports from Settings. Drag it here or paste what's relevant."
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: "Before submitting"
+      options:
+        - label: "I downloaded the app from the official Releases page of this repository."
+          required: true
+        - label: "I searched and there isn't already an open issue about this."
+          required: true
